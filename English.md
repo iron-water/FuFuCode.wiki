@@ -1,4 +1,4 @@
-# FuFuCode 3.0 — Revolution & Upheaval (革新与激变)
+# FuFuCode 3.0
 
 **A local-first coding agent workbench powered by the pure-C# FUMO microkernel, uniting Desktop App, FUI, CLI, and Browser WEB (`src/web/`) over one `FumoHost` Protocol v3 daemon.**
 

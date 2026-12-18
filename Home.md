@@ -1,10 +1,10 @@
-# FuFuCode 3.0 — 革新与激变
+# FuFuCode 3.0
 
 **基于纯 C# FUMO 微内核、单宿主四端同源（Desktop App · FUI · CLI · Browser WEB）的本地优先编码 Agent 工作台。**
 
 FuFuCode **v3.0.0** 是一次面向底座与交互的彻底重构：所有端统一接入 **`FumoHost`（协议 v3）**，历史 `subagent` / `graph_*` 合一为 **Labmen** 多成员协作引擎，工具、扩展、表面与设置收敛为 **CapabilityRegistry（一表 · 两锁 · 五面）** 并打通 **`ask_user(elevations)`** 人类直接提权闭环，同时正式恢复 **Linux x64（`.NET 11`）** 双端发布。
 
-- [English Handbook](English) · [GitHub 仓库](https://github.com/iron-water/FuFuCode) · [v3.0.0 Release（革新与激变）](https://github.com/iron-water/FuFuCode/releases/tag/v3.0.0)
+- [English Handbook](English) · [GitHub 仓库](https://github.com/iron-water/FuFuCode) · [v3.0.0 Release](https://github.com/iron-water/FuFuCode/releases/tag/v3.0.0)
 
 ## v3.0.0 下载与平台范围
 

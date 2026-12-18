@@ -1,6 +1,6 @@
 ### FuFuCode 3.0 手册
 
-* [首页（革新与激变）](Home)
+* [首页](Home)
 * [快速上手](Getting-Started)
 * [English Guide](English)
 

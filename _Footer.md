@@ -1,1 +1,1 @@
-FuFuCode 3.0「革新与激变」· [GitHub 仓库](https://github.com/iron-water/FuFuCode) · [Releases](https://github.com/iron-water/FuFuCode/releases/tag/v3.0.0) · [MIT License](https://github.com/iron-water/FuFuCode/blob/main/LICENSE)
+FuFuCode 3.0· [GitHub 仓库](https://github.com/iron-water/FuFuCode) · [Releases](https://github.com/iron-water/FuFuCode/releases/tag/v3.0.0) · [MIT License](https://github.com/iron-water/FuFuCode/blob/main/LICENSE)
