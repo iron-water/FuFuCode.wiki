@@ -1,6 +1,6 @@
 # FuFuCode 使用手册
 
-[English quick start](https://github.com/iron-water/FuFuCode/wiki/English) · [下载发行版](https://github.com/iron-water/FuFuCode/releases/latest) · [源代码](https://github.com/iron-water/FuFuCode) · [问题反馈](https://github.com/iron-water/FuFuCode/issues)
+[English quick start](https://github.com/iron-water/FuFuCode/wiki/English) · [仓库概览 (README)](https://github.com/iron-water/FuFuCode/blob/main/README.zh-CN.md) · [下载发行版](https://github.com/iron-water/FuFuCode/releases/latest) · [源代码](https://github.com/iron-water/FuFuCode) · [问题反馈](https://github.com/iron-water/FuFuCode/issues)
 
 FuFuCode 是一个在本机仓库里工作的编码助手。你提供模型端点，在桌面 App、全屏终端 `fui` 或命令行 `fufucode` 中工作。在 2.4 系列中，会话由同一个后台进程 **FumoHost** 管理。模型可以在本机运行，也可以来自远程服务；选择远程服务时，请先确认哪些代码可以发送出去。
 
@@ -24,7 +24,7 @@ fufucode --new --plan "从 README 出发，找出程序入口和一个对应的�
 | [主线源码 2.4.13](https://github.com/iron-water/FuFuCode/tree/cdf24750952fd8e6433d698066ea7b18e6fd1ff5) | 帮助中有 `team` 和 `trust`，宿主协议 v3 | 可以使用 Labmen。需要从源码构建，不能把这里的版本号当作下载链接。 |
 | [Linux x64 发行版 v2.0.0](https://github.com/iron-water/FuFuCode/releases/tag/v2.0.0) | `Fufucode-2.0.0-linux-x64.tar.gz` | 看 [Linux 安装与试用](https://github.com/iron-water/FuFuCode/wiki/Linux)，旧包的宿主命令与本手册不同。 |
 
-主线示例固定在可复现的源码版本，不代表最新发行包。后续[源码 2.4.16](https://github.com/iron-water/FuFuCode/tree/55a7f88ad06ab4456eba4204032e184761e17a7a)还修复了团队起始对话在中断后无法再次调集的问题，并增加了 [Chrix 上的 FUI 与 Magpie 同步](https://github.com/iron-water/FuFuCode/wiki/Linux)。
+主线示例固定在可复现的源码版本，不代表最新发行包。`main` 分支后续已合入团队起始对话中断恢复、[`Chrix` 上的 FUI 与 Magpie 同步](https://github.com/iron-water/FuFuCode/wiki/Linux)、`locks.json` 两锁权限模型、`surface` 元界面、桌面端 Labmen 功能区/侧栏收件箱与存活策略，以及 `team export` 中断恢复。完整模块地图见 [中文 README](https://github.com/iron-water/FuFuCode/blob/main/README.zh-CN.md)。
 
 用其他版本时，先看该版本的帮助。**同一数据目录不要混用不同协议的客户端与宿主。** 遇到协议不一致，请看[切换版本与排错](https://github.com/iron-water/FuFuCode/wiki/Troubleshooting)。
 

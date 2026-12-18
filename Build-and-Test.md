@@ -63,11 +63,11 @@ if ($exitCode -ne 0) { throw "回归失败，查看 $report 中的日志。" }
 
 | 修改位置 | `-Suite` 参数值 | 运行内容举例 |
 | --- | --- | --- |
-| [FUMO](https://github.com/iron-water/FuFuCode/wiki/FUMO) | `FuFuCode.Fumo.Tests` | 工具调度、模型协议、压缩与恢复；运行器传 `--all` |
+| [FUMO](https://github.com/iron-water/FuFuCode/wiki/FUMO) | `FuFuCode.Fumo.Tests` | 工具调度、模型协议、压缩与恢复；运行器传 `--all`（`main` 分支已将原 `15`/`overnight` 归并，原 `17` grep 用例整合为 `--case grep`） |
 | 共享宿主、CLI、工作区 | `FuFuCode.Host.Tests` | 常规套件和额外的 `--workspace` 进程，因此会有两份结果 |
-| 全屏终端 | `FuFuCode.Fui.Tests` | 输入、渲染与终端交互 |
+| 全屏终端 | `FuFuCode.Fui.Tests` | 输入、渲染、工作台与会话侧栏（`sessions`/`info`/`context`/`plan`）交互 |
 | 桌面应用 | `FuFuCode.App.Tests` | 无头 Avalonia、设置和消息时间线 |
-| 扩展 | `FuFuCode.Extensions.Tests` | 扩展装配与功能回归 |
+| 扩展 | `FuFuCode.Extensions.Tests` | 扩展装配、能力门禁、多面侧栏/灵动岛与工具扩展回归 |
 
 ```powershell
 $focused = Join-Path $run 'fumo-only'

@@ -77,8 +77,9 @@ fufucode --new --plan "Read README.md and quote the project codename line."
 
 Before sharing an error report, remove keys, private URLs, file paths and conversation content.
 
-## More guides in Simplified Chinese
+## More guides & documentation
 
-- [Wiki home](https://github.com/iron-water/FuFuCode/wiki) · [Installation and ZIP setup](https://github.com/iron-water/FuFuCode/wiki/Getting-Started) · [Troubleshooting](https://github.com/iron-water/FuFuCode/wiki/Troubleshooting)
-- [Models and endpoints](https://github.com/iron-water/FuFuCode/wiki/Models) · [Permissions and project trust](https://github.com/iron-water/FuFuCode/wiki/Permissions)
-- [Terminal shortcuts](https://github.com/iron-water/FuFuCode/wiki/FUI) · [CLI and scripting](https://github.com/iron-water/FuFuCode/wiki/CLI) · [Desktop](https://github.com/iron-water/FuFuCode/wiki/Desktop) · [Labmen](https://github.com/iron-water/FuFuCode/wiki/Labmen) · [Workspaces](https://github.com/iron-water/FuFuCode/wiki/Workspaces)
+- [README (English)](https://github.com/iron-water/FuFuCode/blob/main/README.md) · [简体中文 README](https://github.com/iron-water/FuFuCode/blob/main/README.zh-CN.md) · [Wiki Home (中文)](https://github.com/iron-water/FuFuCode/wiki)
+- [Installation and ZIP setup](https://github.com/iron-water/FuFuCode/wiki/Getting-Started) · [Linux guide](https://github.com/iron-water/FuFuCode/wiki/Linux) · [Troubleshooting](https://github.com/iron-water/FuFuCode/wiki/Troubleshooting)
+- [Models and endpoints](https://github.com/iron-water/FuFuCode/wiki/Models) · [Permissions, trust & locks](https://github.com/iron-water/FuFuCode/wiki/Permissions)
+- [Terminal shortcuts (FUI)](https://github.com/iron-water/FuFuCode/wiki/FUI) · [CLI and scripting](https://github.com/iron-water/FuFuCode/wiki/CLI) · [Desktop](https://github.com/iron-water/FuFuCode/wiki/Desktop) · [Labmen](https://github.com/iron-water/FuFuCode/wiki/Labmen) · [Workspaces](https://github.com/iron-water/FuFuCode/wiki/Workspaces) · [Extensions](https://github.com/iron-water/FuFuCode/wiki/Extensions) · [FUMO & FumoHost](https://github.com/iron-water/FuFuCode/wiki/FUMO) · [Build & Test](https://github.com/iron-water/FuFuCode/wiki/Build-and-Test)

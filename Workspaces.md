@@ -93,7 +93,7 @@ fufucode team read_result TEAM MEMBER
 
 检查通过后，**由人执行** `fufucode team export TEAM`。若有多个项目的顶层分叉，用 `fufucode team export TEAM MEMBER` 指定目标项目的顶层 `fork` 成员。**成员 ID 用来选项目，不是只导出该成员的修改。**
 
-成功后，宿主创建一个本地提交，快进当前分支并更新工作树和暂存区，**不会推送到远端**。用 `git show --stat HEAD` 和 `git status --short --branch` 复核，再按项目流程测试、审阅。
+成功后，宿主创建一个本地提交，快进当前分支并更新工作树和暂存区，**不会推送到远端**。用 `git show --stat HEAD` 和 `git status --short --branch` 复核，再按项目流程测试、审阅。若导出在写绑定前意外中断，`main` 支持显式重跑 `fufucode team export`：当仍停留在原基线且工作树干净时按预写记录重建导出，当 `HEAD` 恰为预写核验提交时仅补完记录而不重复提交；若目标漂移或有未清理改动则拒绝恢复并保留现场。
 
 ## 哪些版本会保留？
 

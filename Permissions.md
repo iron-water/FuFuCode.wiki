@@ -61,4 +61,11 @@ fufucode approve list --json
 
 这是更改权限，不是查询。检查返回的 `policy.requirePublishCheck`。它不会补做已结束的发布检查，也不会把共享写入变成分叉。`team policy` 接受的是补丁本身，不包在 `{"action":"policy",...}` 中；字段拼错会报错，不要靠清空整个策略解决。模型和外部客户端都不能代替人做核验。
 
-**实现依据**：[项目资源检查](https://github.com/iron-water/FuFuCode/blob/cdf24750952fd8e6433d698066ea7b18e6fd1ff5/src/FuFuCode.Core/ProjectTrust.cs) · [执行模式映射](https://github.com/iron-water/FuFuCode/blob/cdf24750952fd8e6433d698066ea7b18e6fd1ff5/src/FuFuCode.Core/Backend/NativeCSharpChatSession.cs) · [会话审批](https://github.com/iron-water/FuFuCode/blob/cdf24750952fd8e6433d698066ea7b18e6fd1ff5/src/FuFuCode.Fumo.Kernel/Kernel/KernelHost.cs)
+## 两锁模型与全机能力总表（主线 `main`）
+
+除上述项目信任、执行模式与团队下放权限外，`main` 分支还将设置、策略与元界面控制统一纳入能力总表，并与桌面端、FUI 同构设置页联动：
+
+- **值与锁分层存储**：全局锁写 `<dataRoot>/locks.json`，项目只 tighten-only 叠加 `.fumo/locks.json`，运行时可追加会话自锁。除开关硬锁外，数值/枚举项支持范围锁（`minimum`、`maximum`、`enum`）。
+- **三道闸门**：条目分别声明是否开放给模型（`ModelExposed`）、是否在提示词直接暴露（`PromptVisible`）以及是否允许加锁（`Lockable`）。未加锁项可由模型通过 `kernel` 工具的 `permissions` / `search` / `get` 查询并用 `set_permission` 调整（含风险建议）；`kernel(action="lock")` 允许模型在当前会话内只紧不松地自锁，但**只有人类可在设置页或 `locks.json` 中解锁**。
+
+**实现依据**：[项目资源检查](https://github.com/iron-water/FuFuCode/blob/cdf24750952fd8e6433d698066ea7b18e6fd1ff5/src/FuFuCode.Core/ProjectTrust.cs) · [执行模式映射](https://github.com/iron-water/FuFuCode/blob/cdf24750952fd8e6433d698066ea7b18e6fd1ff5/src/FuFuCode.Core/Backend/NativeCSharpChatSession.cs) · [会话审批](https://github.com/iron-water/FuFuCode/blob/cdf24750952fd8e6433d698066ea7b18e6fd1ff5/src/FuFuCode.Fumo.Kernel/Kernel/KernelHost.cs) · [能力总表 `CapabilityRegistry`](https://github.com/iron-water/FuFuCode/blob/main/src/FuFuCode.Core/Backend/CapabilityRegistry.cs) · [两锁存储 `PermissionLocks`](https://github.com/iron-water/FuFuCode/blob/main/src/FuFuCode.Core/Backend/PermissionLocks.cs)

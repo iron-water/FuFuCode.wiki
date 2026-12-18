@@ -37,7 +37,9 @@
 | `chat.interactive-ui`、`performance.monitor` | 交互式 UI、性能监视 | 随附 | 封存 |
 | `agent.browser-use`、`agent.computer-use`、`workspace.terminal`、`workspace.layerfs`、`tool.sketch`、`service.speech-synthesis`、`tool.seep-reverse-lab` | 旧版独立插件 | 可选 | 封存 |
 
-主线有 **7 个随附、4 个可选**的公开 SDK 扩展。打包清单中的 `BundledInNativeSetup` 表示是否随附，`AlsoDistZip` 表示是否另发 ZIP；两者可以同时为真。可对照 [v2.4.0 清单](https://github.com/iron-water/FuFuCode/blob/v2.4.0/scripts/packaging/plugins-catalog.psd1) 和 [主线清单](https://github.com/iron-water/FuFuCode/blob/cdf24750952fd8e6433d698066ea7b18e6fd1ff5/scripts/packaging/plugins-catalog.psd1#L24-L129)。
+主线（`cdf24750`）当时为 **7 个随附、4 个可选**公开 SDK 扩展。打包清单中的 `BundledInNativeSetup` 表示是否随附，`AlsoDistZip` 表示是否另发 ZIP；两者可以同时为真。可对照 [v2.4.0 清单](https://github.com/iron-water/FuFuCode/blob/v2.4.0/scripts/packaging/plugins-catalog.psd1) 和 [主线清单（cdf24750）](https://github.com/iron-water/FuFuCode/blob/cdf24750952fd8e6433d698066ea7b18e6fd1ff5/scripts/packaging/plugins-catalog.psd1#L24-L129)。
+
+> **现行主线 `main` 清单调整**：公开随包扩展已调整为 **9 个默认随附 + 1 个可选**——包含跨端会话列表侧栏 `sidebar.sessions`（Core 无头 + 桌面 Fluent 覆写）、灵动岛速率看板 `island.token-meter`（仅 App）、`agent.browser-use`（浏览器外部中继/CDP 控制）与 `tool.antifufu`（跨平台 MCP 逆向工作台），`sidebar.info` / `sidebar.context` / `sidebar.plan` 收口为仅限 `fui` 面；原 `sidebar.jobs`、`workspace.notifications`、`tool.memory`、`automation.cron`、`workspace.sidechat` 已迁入 `ext/future/` 封存（`tool.headless-ui` 保持独立可选 ZIP；最新清单参见 [`plugins-catalog.psd1`](https://github.com/iron-water/FuFuCode/blob/main/scripts/packaging/plugins-catalog.psd1)）。
 
 **封存不是停用。** 主线的 [`ext/future/`](https://github.com/iron-water/FuFuCode/tree/cdf24750952fd8e6433d698066ea7b18e6fd1ff5/ext/future) 是源码档案，不进安装包或插件合集，不能靠 `enable` 恢复。[Chrome / Edge 伴随扩展](https://github.com/iron-water/FuFuCode/tree/cdf24750952fd8e6433d698066ea7b18e6fd1ff5/ext/browser-extension-mv3) 由浏览器加载，不是 `agent.browser-use`；[Magpie 适配器](https://github.com/iron-water/FuFuCode/tree/cdf24750952fd8e6433d698066ea7b18e6fd1ff5/ext/fufu-magpie) 由 Magpie 管理。两者都不计入上表。
 

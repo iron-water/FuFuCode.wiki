@@ -76,7 +76,9 @@ $report.teams[0].members | Where-Object { $_.id -in $created.createdMemberIds } 
 | 查看账单 | `fufucode team bill TEAM --json`，看 `teams[0].bill` |
 | 停止成员及其下属，不撤销已经发生的修改 | `fufucode team stop TEAM MEMBER` |
 
-**[桌面 App](https://github.com/iron-water/FuFuCode/wiki/Desktop)** 用 `F6` 在对话和拓扑之间切换。**[FUI](https://github.com/iron-water/FuFuCode/wiki/FUI)** 输入 `/team`，左右键切换团队，上下键选成员，空格展开子团队，`Tab` 看收件箱，`Enter` 跟随成员或处理待办，`B` 看账单。跟随时请核对成员及其工作区。
+**[桌面 App](https://github.com/iron-water/FuFuCode/wiki/Desktop)** 用 `F6` 在对话和拓扑之间切换，顶部功能区含「调集」「存活策略」「接入当前对话」「删除整队」「收件箱」与「统计」。**[FUI](https://github.com/iron-water/FuFuCode/wiki/FUI)** 输入 `/team`，左右键切换团队，上下键选成员，空格展开子团队，`Tab` 看收件箱，`Enter` 跟随成员或处理待办，`L` 选存活策略，`B` 看账单。跟随时请核对成员及其工作区。
+
+`main` 默认还会根据 `settings.json` 中的 `teamReports` 控制上行汇报节奏（支持在 App/FUI 设置页与 CLI 调整）：默认 `completionDelivery = "pull"` 仅在自然回合按结果游标摘要未读成果，`busyOperatorSend = "in_turn"` 在安全点插队消费而不制造幽灵回合，`idleRootSend = "passive"` 避免普通上行汇报擅自唤醒空闲根对话。
 
 ## 什么时候发消息，什么时候发到事实板？
 
@@ -94,7 +96,7 @@ fufucode team board read TEAM ENTRY_ID
 
 查看 `teams[0].inbox` 的 `delivery`、`to`、`from`，再对照成员的 `waitingFor`：
 
-- **`ask` 且 `to` 是 `human`**：在 App 回复或在 FUI 收件箱按 `Enter`。CLI 用 `fufucode team reply TEAM RECEIPT_ID "只统计单元测试"`。优先用 `receiptId`，没有时用唯一的 `id`。普通消息、发帖不能解除这次提问。
+- **`ask` 且 `to` 是 `human`**：在 App 侧栏收件箱回复或在 FUI 收件箱按 `Enter`。CLI 用 `fufucode team reply TEAM RECEIPT_ID "只统计单元测试"`。优先使用问题唯一的 `receiptId`，仅唯一匹配时可用原 `id`；成员间的双向 `ask` 也要求答复方同时具备有效回程连线。普通消息、发帖不能解除这次提问。
 - **`approval`**：这是工具执行申请。FUI 按 `Enter` 前往原会话；CLI 用 `fufucode approve --session MEMBER list` 查看详情，`MEMBER` 取请求的 `from`。核对后用 `fufucode approve --session MEMBER reject REQUEST_ID` 拒绝，确实同意才把 `reject` 换成 `accept`。`team reply` 不能授权。
 - **`publish_check` 或冲突**：先核对目标分支和封存版本，按[工作区交付步骤](https://github.com/iron-water/FuFuCode/wiki/Workspaces)处理。确认冲突通知不会自动合并文件。
 - **没有人的待办**：检查被等待成员的状态，或重新打开团队中的对话。`result` 是报告，无须答复。
