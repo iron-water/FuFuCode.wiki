@@ -1,26 +1,23 @@
-[**FuFuCode 使用手册**](https://github.com/iron-water/FuFuCode/wiki) · [English](https://github.com/iron-water/FuFuCode/wiki/English)
+### FuFuCode 3.0 手册
 
-**开始使用**
+* [首页（革新与激变）](Home)
+* [快速上手](Getting-Started)
+* [English Guide](English)
 
-- [Windows 安装与初次对话](https://github.com/iron-water/FuFuCode/wiki/Getting-Started)
-- [Linux 安装与试用](https://github.com/iron-water/FuFuCode/wiki/Linux)
-- [模型与端点](https://github.com/iron-water/FuFuCode/wiki/Models)
-- [项目信任与审批](https://github.com/iron-water/FuFuCode/wiki/Permissions)
+### 核心体系
+* [FUMO 微内核与宿主](FUMO)
+* [Labmen 团队协作](Labmen)
+* [权限、双锁与直接提权](Permissions)
+* [工作区与检查点](Workspaces)
+* [模型、协议与凭据](Models)
 
-**日常工作**
+### 四端与扩展
+* [桌面端 App（Win11）](Desktop)
+* [FUI 全屏终端](FUI)
+* [CLI（`fufucode` / `ffc`）](CLI)
+* [扩展与浏览器方案 A](Extensions)
+* [Linux 3.0 指南](Linux)
 
-- [Desktop 桌面应用](https://github.com/iron-water/FuFuCode/wiki/Desktop)
-- [CLI 命令行](https://github.com/iron-water/FuFuCode/wiki/CLI)
-- [FUI 全屏终端](https://github.com/iron-water/FuFuCode/wiki/FUI)
-- [扩展与技能](https://github.com/iron-water/FuFuCode/wiki/Extensions)
-- [故障排查](https://github.com/iron-water/FuFuCode/wiki/Troubleshooting)
-
-**主线协作**
-
-- [Labmen 团队](https://github.com/iron-water/FuFuCode/wiki/Labmen)
-- [工作区与检查点](https://github.com/iron-water/FuFuCode/wiki/Workspaces)
-
-**参与开发**
-
-- [FUMO 与 FumoHost](https://github.com/iron-water/FuFuCode/wiki/FUMO)
-- [构建与测试](https://github.com/iron-water/FuFuCode/wiki/Build-and-Test)
+### 工程与排查
+* [构建与三档 TIA 测试](Build-and-Test)
+* [故障排查](Troubleshooting)

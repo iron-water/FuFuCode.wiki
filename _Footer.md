@@ -1,1 +1,1 @@
-[返回手册](https://github.com/iron-water/FuFuCode/wiki) · [English](https://github.com/iron-water/FuFuCode/wiki/English) · [下载与版本记录](https://github.com/iron-water/FuFuCode/releases) · [反馈问题](https://github.com/iron-water/FuFuCode/issues) — 反馈时请注明版本和使用入口，先移除密钥、会话内容及其他敏感信息。
+FuFuCode 3.0「革新与激变」· [GitHub 仓库](https://github.com/iron-water/FuFuCode) · [Releases](https://github.com/iron-water/FuFuCode/releases/tag/v3.0.0) · [MIT License](https://github.com/iron-water/FuFuCode/blob/main/LICENSE)
